@@ -184,8 +184,10 @@ button{font:inherit;color:inherit}
 /* Kapanış */
 .final{text-align:center;padding:88px 0}
 .final .wrap{display:grid;justify-items:center;gap:22px}
-.final .bubble{background:#fff;border-radius:50%;width:220px;height:220px;display:grid;place-items:end center;overflow:hidden}
-.final .bubble img{width:158px}
+/* Yuvarlak, zıplamanın tamamını içine alıyor: ahududu ayı aynı renk zeminde
+   kayboluyordu. */
+.final .bubble{background:#fff;border-radius:50%;width:290px;height:290px;display:grid;place-items:center}
+.final .bubble img{width:150px}
 .final .stores{justify-content:center}
 
 .foot{background:var(--surface);padding:56px 0 120px;font-size:16px}

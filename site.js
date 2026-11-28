@@ -58,8 +58,8 @@
       b.addEventListener('click', function () {
         var year = b.dataset.plan === 'yil';
         all.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        price.innerHTML = year ? '33,33 ₺ <small>/ay</small>' : '40 ₺ <small>/ay</small>';
-        sub.textContent = year ? 'Yılda 400 ₺ olarak tahsil edilir; aylık plana göre %17 daha uygun.' : 'Her ay yenilenir.';
+        price.innerHTML = year ? '33,33 ₺ <small>/ay</small>' : '39,99 ₺ <small>/ay</small>';
+        sub.textContent = year ? 'Yılda 399,99 ₺ olarak tahsil edilir; aylık plana göre %17 daha uygun.' : 'Her ay yenilenir.';
       });
     });
   }

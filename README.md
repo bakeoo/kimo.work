@@ -23,9 +23,16 @@ Bu depo uygulamanın tanıtım sitesini ve zorunlu hukuki metinlerini barındır
 
 ## Teknik
 
-Düz statik HTML. **Derleme adımı yok, bağımlılık yok, JavaScript yok.**
-Her sayfa kendi CSS'ini `<head>` içinde taşır; dışarıdan yalnızca Google Fonts yüklenir
-ve o da yüklenmezse sayfa sistem yazı tipiyle sorunsuz görünür.
+Düz statik HTML. **Derleme adımı yok, bağımlılık yok.** Bütün sayfalar `site.css`i
+paylaşır; `site.js` yalnızca ana sayfadaki deneme sorusu, mentor sesleri, fiyat geçişi ve
+indirme çubuğu içindir, kapalıyken sayfa yine okunur.
+
+Dışarıdan hiçbir dosya yüklenmez. Yazı tipi (Nunito, SIL OFL) `fonts/` altında: ziyaretçilerin
+çoğu reşit değil, adresleri üçüncü tarafa gitmesin. `site.css` ya da `site.js` değişince
+sayfalardaki `?v=` sayısı artırılır.
+
+`img/ekran-*` görüntüleri uygulamanın yerel demo hesabından çekildi; içindeki soruları biz
+yazdık, kişi adları uydurma.
 
 Sayfalar koyu temayı `prefers-color-scheme` ile destekler.
 

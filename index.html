@@ -3,279 +3,187 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kimo — Yanlışların en iyi kaynağın</title>
-<meta name="description" content="YKS'ye hazırlanan öğrenciler için hata defteri. Çözemediğin soruyu çek, konusu otomatik çıksın, doğru günde karşına gelsin.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<title>Kimo: YKS hata defteri</title>
+<meta name="description" content="Çözemediğin soruyu çek. Kimo konusunu bulsun, unutmaya başladığın gün önüne getirsin. YKS'ye hazırlananlar için ücretsiz hata defteri.">
+<link rel="canonical" href="https://kimo.work/">
+<link rel="preload" href="./fonts/Nunito-900.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./site.css?v=3">
 <link rel="icon" href="./favicon.ico?v=3" sizes="48x48">
 <link rel="icon" href="./favicon.svg?v=3" type="image/svg+xml">
-<link rel="icon" href="./favicon-32.png?v=3" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=3">
 <link rel="manifest" href="./site.webmanifest">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#170D14" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kimo — Yanlışların en iyi kaynağın">
-<meta property="og:description" content="YKS'ye hazırlanan öğrenciler için hata defteri. Çözemediğin soruyu çek, konusu otomatik çıksın, doğru günde karşına gelsin.">
+<meta property="og:url" content="https://kimo.work/">
+<meta property="og:title" content="Kimo: Aynı yanlışı iki kez yapma">
+<meta property="og:description" content="Çözemediğin soruyu çek. Kimo konusunu bulsun, unutmaya başladığın gün önüne getirsin.">
+<meta property="og:image" content="https://kimo.work/img/paylasim.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Kimo">
 <meta property="og:locale" content="tr_TR">
-<meta name="twitter:card" content="summary">
-<style>
-  :root{
-    --paper:#FFFFFF; --card:#F3F3F5; --sunken:#F3F3F5; --line:#ECECEF; --shadow:#E2E2E7;
-    --ink:#1B1A1F; --ink2:#6B6A73; --ink3:#6B6A73;
-    --coral:#C8174A; --coral-deep:#8E0E33; --coral-ink:#B8163F; --coral-soft:#FCEBF0; --coral-ink2:#6B6A73;
-    --photo:#F3F3F5;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#170D14; --card:#241620; --sunken:#241620; --line:#33212D; --shadow:#0B0609;
-      --ink:#FBEFF3; --ink2:#B79AA8; --ink3:#B79AA8;
-      --coral:#E8285F; --coral-deep:#9C1240; --coral-ink:#F0607F; --coral-soft:#3A1627; --coral-ink2:#B79AA8;
-      --photo:#241620;
-    }
-  }
-  html{ scroll-behavior:smooth; }
-  body{ margin:0; background:var(--paper,#FFFFFF); color:var(--ink,#1B1A1F); font-family:'Nunito',system-ui,sans-serif;font-weight:500; -webkit-font-smoothing:antialiased; }
-  a{ color:var(--coral-ink,#B8163F); text-decoration:none; }
-  a:hover{ text-decoration:underline; }
-  *{ box-sizing:border-box; }
-  @keyframes bob{ 0%,100%{transform:translateY(0) rotate(0deg)} 50%{transform:translateY(-8px) rotate(2deg)} }
-</style>
+<meta name="twitter:card" content="summary_large_image">
+<script src="./site.js?v=3" defer></script>
 </head>
 <body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
 
-<div style="display:flex;flex-direction:column;align-items:center;width:100%">
+<header class="top"><div class="wrap">
+  <a class="brand" href="./index.html"><img src="./logo-rozet.svg" width="36" height="35" alt="">kimo</a>
+  <nav aria-label="Sayfa">
+    <a href="#nasil-calisir">Nasıl çalışır</a>
+    <a href="#mentorlar">Mentorlar</a>
+    <a href="#plus">Plus</a>
+    <a href="#sss">Sorular</a>
+  </nav>
+  <a class="btn small" href="https://play.google.com/store/apps/details?id=work.kimo.app&amp;referrer=utm_source%3Dkimo.work%26utm_campaign%3Dust">İndir</a>
+</div></header>
 
-  <header style="width:100%;display:flex;justify-content:center;border-bottom:1px solid var(--line,#ECECEF);background:var(--paper,#FFFFFF);position:sticky;top:0;z-index:10">
-    <div style="width:100%;max-width:1080px;padding:14px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-      <a href="./index.html" style="min-height:44px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink,#1B1A1F)">
-        <img src="./logo-rozet.svg" width="34" height="33" alt="" style="flex:none">
-        <span style="font-family:'Nunito',sans-serif;font-size:26px;font-weight:900;letter-spacing:-0.02em;line-height:1">kimo</span>
-      </a>
-      <nav style="flex:1;display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap">
-        <a href="#nasil-calisir" style="min-height:44px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:500;color:var(--ink2,#6B6A73)">Nasıl çalışır</a>
-        <a href="#ozellikler" style="min-height:44px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:500;color:var(--ink2,#6B6A73)">Özellikler</a>
-        <a href="#plus" style="min-height:44px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:500;color:var(--ink2,#6B6A73)">Plus</a>
-        <a href="#sss" style="min-height:44px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:500;color:var(--ink2,#6B6A73)">SSS</a>
-        <a href="./iletisim.html" style="min-height:44px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:500;color:var(--ink2,#6B6A73)">İletişim</a>
-      </nav>
+<main id="icerik">
+
+<section class="hero"><div class="wrap">
+  <div class="hero-text">
+    <h1>Aynı yanlışı iki kez yapma</h1>
+    <p class="lede">Çözemediğin soruyu çek. Kimo konusunu bulsun, unutmaya başladığın gün önüne getirsin.</p>
+    <div class="stores">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=work.kimo.app&amp;referrer=utm_source%3Dkimo.work%26utm_campaign%3Dgiris">Google Play'den indir</a>
+      <span class="soon"><span><small>Yakında</small><b>App Store</b></span></span>
     </div>
-  </header>
+    <p class="note">YKS'ye hazırlananlar için. Ücretsiz başlar, 13 yaş ve üzeri.</p>
+  </div>
+  <div class="stage">
+    <div class="phone"><img src="./img/ekran-bugun.webp" width="720" height="1600" alt="Kimo'nun Bugün ekranı: sınava kalan gün, çalışma düzeni ve bekleyen altı soru"></div>
+    <div class="push a"><img src="./img/mentor-muazzez-teyze.webp" width="256" height="256" alt=""><span><b>Muazzez Teyze</b>Çayını koydum kuzum, 6 tekrarı birlikte halledelim.</span></div>
+    <div class="push b"><img src="./img/mentor-sanayi-ustasi.webp" width="256" height="256" alt=""><span><b>Sanayi Ustası</b>Tezgâhta 6 soru duruyor evlat. Geç başına.</span></div>
+    <picture><source srcset="./img/kimo-wave-sabit.webp" media="(prefers-reduced-motion: reduce)"><img class="bear" src="./img/kimo-wave.webp" width="315" height="362" alt="El sallayan Kimo"></picture>
+  </div>
+</div></section>
 
-  <main style="width:100%;max-width:1080px;padding:0 24px;display:flex;flex-direction:column;gap:88px">
-
-    <section style="padding:56px 0 8px;display:flex;gap:40px;align-items:center;flex-wrap:wrap">
-      <div style="flex:1;min-width:300px;display:flex;flex-direction:column;gap:20px">
-        <span style="align-self:flex-start;background:var(--coral-soft,#FCEBF0);color:var(--coral-ink,#B8163F);font-size:13.5px;font-weight:700;padding:8px 14px;border-radius:16px">YKS'ye hazırlananlar için</span>
-        <h1 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(38px,6vw,60px);line-height:1.05;font-weight:900;letter-spacing:-0.02em;text-wrap:pretty">Yanlışların<br>en iyi kaynağın</h1>
-        <p style="margin:0;font-size:18px;line-height:1.6;color:var(--ink2,#6B6A73);max-width:520px;text-wrap:pretty">Çözemediğin soruyu çek. Kimo soruyu okuyup konusunu çıkarsın, hata defterine düşsün ve tam unutmaya başladığın gün karşına gelsin.</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:4px">
-          <div style="min-height:56px;min-width:184px;border:2px dashed var(--line,#ECECEF);border-radius:16px;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;background:var(--card,#FFFFFF)">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--ink3,#6B6A73)"><path d="M16.4 12.8c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.2 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.5zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
-            <div style="display:flex;flex-direction:column;line-height:1.15">
-              <span style="font-size:11px;color:var(--ink3,#6B6A73)">Yakında</span>
-              <span style="font-family:'Nunito',sans-serif;font-size:16px;font-weight:800;color:var(--ink,#1B1A1F)">App Store</span>
-            </div>
-          </div>
-          <div style="min-height:56px;min-width:184px;border:2px dashed var(--line,#ECECEF);border-radius:16px;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;background:var(--card,#FFFFFF)">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--ink3,#6B6A73)"><path d="M4 3.3v17.4c0 .5.3.9.7 1.1l9.2-9.8L4.7 2.2c-.4.2-.7.6-.7 1.1zM16.6 8.9L6.3 2.9l8.7 9.1 1.6-3.1zM19.6 11.1l-2-1.2-1.8 3.5 1.8 1.9 2-1.2c.6-.4.6-2.6 0-3zM6.3 21.1l10.3-6-1.6-1.6-8.7 7.6z"/></svg>
-            <div style="display:flex;flex-direction:column;line-height:1.15">
-              <span style="font-size:11px;color:var(--ink3,#6B6A73)">Yakında</span>
-              <span style="font-family:'Nunito',sans-serif;font-size:16px;font-weight:800;color:var(--ink,#1B1A1F)">Google Play</span>
-            </div>
-          </div>
-        </div>
-        <span style="font-size:13.5px;color:var(--ink3,#6B6A73)">13 yaş ve üzeri · Türkçe · Ücretsiz başlar</span>
+<section class="sec alt" id="dene"><div class="wrap">
+  <div class="try">
+    <div>
+      <div class="head" style="margin-bottom:0">
+        <h2>Bir tane dene</h2>
+        <p class="lede">Yanlış yapsan da olur. Kimo'nun bütün işi, o sorunun ne zaman geri geleceğini bilmek: bildikçe aralık açılır, dört kez bilince soru yok olur.</p>
       </div>
-      <div style="flex:none;width:min(320px,100%);display:flex;justify-content:center">
-        <div style="width:280px;height:280px;border-radius:140px;background:var(--coral-soft,#FCEBF0);display:flex;align-items:center;justify-content:center">
-          <img src="./logo-rozet.svg" width="200" height="195" alt="" style="animation:bob 3.6s ease-in-out infinite">
-        </div>
-      </div>
-    </section>
-
-    <section id="nasil-calisir" style="display:flex;flex-direction:column;gap:24px;scroll-margin-top:88px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <span style="font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3,#6B6A73)">Nasıl çalışır</span>
-        <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15">Üç adım, hepsi bu</h2>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:24px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px">
-          <div style="width:48px;height:48px;border-radius:18px;background:var(--coral-soft,#FCEBF0);display:flex;align-items:center;justify-content:center">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--coral-deep,#8E0E33)" stroke-width="2" stroke-linecap="round"><path d="M3 8.5A2 2 0 0 1 5 6.5h2l1.2-2h7.6L17 6.5h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.4"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:20px;font-weight:800">1 · Yanlışını çek</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Denemede ya da kitapta çözemediğin soruyu fotoğrafla. Tek dokunuş, defter yazmak yok.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:24px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px">
-          <div style="width:48px;height:48px;border-radius:18px;background:var(--coral-soft,#FCEBF0);display:flex;align-items:center;justify-content:center">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="18.5" cy="12" r="2.5"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:20px;font-weight:800">2 · Konusu çıksın</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Yapay zekâ soruyu okur, dersini ve konusunu tahmin eder. Sen sadece onaylarsın.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:24px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px">
-          <div style="width:48px;height:48px;border-radius:18px;background:var(--coral-soft,#FCEBF0);display:flex;align-items:center;justify-content:center">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:20px;font-weight:800">3 · Doğru günde gelsin</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Aralıklı tekrar, soruyu tam unutmaya başladığın gün önüne koyar. Merdiveni tamamlayan soru bakım aralığına geçer; bir sonraki tekrarı sınav tarihinden sonraya düşerse “Öğrendim” olur.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="ozellikler" style="display:flex;flex-direction:column;gap:24px;scroll-margin-top:88px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <span style="font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3,#6B6A73)">Özellikler</span>
-        <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15">Çalışmayı sürdüren şeyler</h2>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:19px;font-weight:800">Kendi hata bankan</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink2,#6B6A73)">Her yanlış bir kart. Derse ve konuya göre görürsün; en çok nerede takıldığın bir bakışta belli olur.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:19px;font-weight:800">Aralıklı tekrar</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink2,#6B6A73)">1, 3, 7, 14 ve 30. günde geri gelir. Hangi soruyu ne zaman tekrar edeceğini düşünmek zorunda kalmazsın.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:19px;font-weight:800">Arkadaşına soru gönder</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink2,#6B6A73)">Takıldığın soruyu arkadaşına iletebilirsin. Gelen her soruyu silme, şikâyet etme ve engelleme senin elinde.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:24px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:19px;font-weight:800">Lig ve seri</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink2,#6B6A73)">Haftalık lig ve günlük seri, düzenli çalışmayı oyuna çevirir. Ceza yok: kaçırdığın gün seni cezalandırmaz, yeniden başlatır.</p>
-        </div>
-      </div>
-    </section>
-
-    <section style="display:flex;flex-direction:column;gap:24px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <span style="font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3,#6B6A73)">Uygulamadan</span>
-        <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15">Ekranlar</h2>
-      </div>
-      <div style="display:flex;gap:20px;flex-wrap:wrap;justify-content:center">
-        <div style="width:210px;height:430px;border-radius:30px;border:1px solid var(--line,#ECECEF);background:var(--photo,#F3F3F5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink3,#6B6A73)" stroke-width="1.8" stroke-linecap="round"><path d="M3 8.5A2 2 0 0 1 5 6.5h2l1.2-2h7.6L17 6.5h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.4"/></svg>
-          <span style="font-size:13px;font-weight:700;color:var(--ink2,#6B6A73)">Bugün ekranı</span>
-        </div>
-        <div style="width:210px;height:430px;border-radius:30px;border:1px solid var(--line,#ECECEF);background:var(--photo,#F3F3F5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink3,#6B6A73)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9.5h6M9 13.5h4"/></svg>
-          <span style="font-size:13px;font-weight:700;color:var(--ink2,#6B6A73)">Hatalarım</span>
-        </div>
-        <div style="width:210px;height:430px;border-radius:30px;border:1px solid var(--line,#ECECEF);background:var(--photo,#F3F3F5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink3,#6B6A73)" stroke-width="1.8" stroke-linecap="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg>
-          <span style="font-size:13px;font-weight:700;color:var(--ink2,#6B6A73)">Pratik oturumu</span>
-        </div>
-        <div style="width:210px;height:430px;border-radius:30px;border:1px solid var(--line,#ECECEF);background:var(--photo,#F3F3F5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink3,#6B6A73)" stroke-width="1.8" stroke-linecap="round"><path d="M7 20V10M12 20V5M17 20v-7"/></svg>
-          <span style="font-size:13px;font-weight:700;color:var(--ink2,#6B6A73)">Lig</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="plus" style="display:flex;flex-direction:column;gap:24px;scroll-margin-top:88px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <span style="font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3,#6B6A73)">Plus</span>
-        <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15">Daha çok soru çekmek isteyenlere</h2>
-        <p style="margin:0;font-size:17px;line-height:1.6;color:var(--ink2,#6B6A73);max-width:620px">Kimo ücretsiz çalışır. Plus, yapay zekânın bir oturumda okuyabileceği soru sayısını beş katına çıkarır — hata defterin, tekrar planın ve pratik her iki durumda da tamamen açıktır.</p>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-        <div style="background:var(--card,#FFFFFF);border-radius:26px;padding:26px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:16px">
-          <div style="display:flex;flex-direction:column;gap:4px">
-            <span style="font-family:'Nunito',sans-serif;font-size:22px;font-weight:800">Ücretsiz</span>
-            <span style="font-family:'Nunito',sans-serif;font-size:34px;font-weight:900">0 ₺</span>
-          </div>
-          <div style="height:1px;background:var(--line,#ECECEF)"></div>
-          <div style="display:flex;flex-direction:column;gap:10px">
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">8 saatte 10 soru analizi</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">Ayda 300 analiz</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">Hata defteri, tekrar planı ve pratik sınırsız kullanılır</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">Reklam izleyerek günde 3 ekstra analiz</span></div>
-          </div>
-        </div>
-        <div style="background:var(--coral-soft,#FCEBF0);border-radius:26px;padding:26px;box-shadow:0 2px 0 var(--coral-deep,#8E0E33);display:flex;flex-direction:column;gap:16px;position:relative">
-          <span style="position:absolute;top:-12px;right:20px;background:var(--coral,#C8174A);color:#FFFFFF;font-size:12px;font-weight:700;padding:5px 11px;border-radius:12px">Yıllıkta %33 avantaj</span>
-          <div style="display:flex;flex-direction:column;gap:4px">
-            <span style="font-family:'Nunito',sans-serif;font-size:22px;font-weight:800;color:var(--coral-ink,#B8163F)">Kimo Plus</span>
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
-              <span style="font-family:'Nunito',sans-serif;font-size:34px;font-weight:900;color:var(--ink,#1B1A1F)">100 ₺<span style="font-size:18px;font-weight:700">/ay</span></span>
-              <span style="font-size:14px;color:var(--coral-ink2,#6B6A73)">yıllık ödemede · aylık 150 ₺</span>
-            </div>
-          </div>
-          <div style="height:1px;background:var(--coral-deep,#8E0E33);opacity:0.25"></div>
-          <div style="display:flex;flex-direction:column;gap:10px">
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5"><strong>8 saatte 50 soru analizi</strong> — bir oturumda 5 kat daha fazla</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">Ayda 1.000 analiz</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">Reklam yok</span></div>
-            <div style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral-ink,#B8163F)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M5 12l5 5 9-10"/></svg><span style="flex:1;font-size:15.5px;line-height:1.5">7 gün ücretsiz deneme</span></div>
-          </div>
-          <p style="margin:0;font-size:13px;line-height:1.55;color:var(--coral-ink2,#6B6A73)">Abonelik uygulama içinden başlatılır ve mağaza hesabından tahsil edilir; deneme süresi bitmeden iptal edilmezse otomatik yenilenir. İptal, mağaza hesabının abonelik ayarlarından yapılır.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="sss" style="display:flex;flex-direction:column;gap:24px;scroll-margin-top:88px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <span style="font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3,#6B6A73)">Sık sorulanlar</span>
-        <h2 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15">Merak edilenler</h2>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px;max-width:760px">
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Kimo soruyu çözüyor mu?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Hayır. Yapay zekâ soruyu okur, dersini ve konusunu çıkarır; çözümü ya da doğru cevabı üretmez. Doğru şıkkı sen işaretlersin. Amaç soruyu çözmek değil, bir daha aynı hatayı yapmaman.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Çektiğim fotoğrafları kim görüyor?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Varsayılan olarak yalnızca sen. Bir soruyu arkadaşına gönderirsen o kişi görür. Fotoğraflar analiz için yurt dışındaki yapay zekâ servisine iletilir; bu aktarım için ilk kullanımda ayrıca onayın alınır ve onay vermeden yeni soru ekleyemezsin. Ayrıntılar <a href="./gizlilik-politikasi.html">Gizlilik Politikası</a>'nda.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Analiz hakkım bitince ne oluyor?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Fotoğrafı sıraya alabilirsin; hakkın yenilendiğinde Kimo okur ve soru defterine düşer. İstersen kısa bir reklam izleyip ek hak kazanırsın.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Kaç yaşından itibaren kullanılabilir?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">13 yaş ve üzeri. Kayıt sırasında doğum yılı sorulur; 13 yaşından küçük olduğunu belirtenler hesap açamaz.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Hesabımı nasıl silerim?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Uygulamada Ayarlar → Hesabımı sil. Uygulamaya erişimin yoksa e-postayla da talep edebilirsin; adımlar <a href="./hesap-silme.html">Hesap silme</a> sayfasında.</p>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px 22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:8px">
-          <h3 style="margin:0;font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Uygulama bir öğretmenin yerini tutar mı?</h3>
-          <p style="margin:0;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Hayır. Kimo bir çalışma aracıdır; öğretmenlik, özel ders veya danışmanlık hizmeti değildir. Sınav sonucuna dair bir garanti vermez.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer style="width:100%;display:flex;justify-content:center;margin-top:88px;border-top:1px solid var(--line,#ECECEF);background:var(--sunken,#F3F3F5)">
-    <div style="width:100%;max-width:1080px;padding:40px 24px 32px;display:flex;gap:36px;flex-wrap:wrap">
-      <div style="flex:1;min-width:240px;display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:9px">
-          <img src="./logo-rozet.svg" width="28" height="27" alt="" style="flex:none">
-          <span style="font-family:'Nunito',sans-serif;font-size:22px;font-weight:900;letter-spacing:-0.02em;line-height:1">kimo</span>
-        </div>
-        <p style="margin:0;font-size:14.5px;line-height:1.6;color:var(--ink2,#6B6A73);max-width:280px">YKS'ye hazırlananlar için hata defteri. Türkçe, 13 yaş ve üzeri.</p>
-        <span style="font-size:13px;color:var(--ink3,#6B6A73)">© 2026 Ebubekir Taha Karagöz</span>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:2px;min-width:180px">
-        <span style="font-size:12.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3,#6B6A73);margin-bottom:6px">Yasal</span>
-        <a href="./kullanim-kosullari.html" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">Kullanım Koşulları</a>
-        <a href="./gizlilik-politikasi.html" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">Gizlilik Politikası</a>
-        <a href="./kvkk-aydinlatma-metni.html" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">KVKK Aydınlatma Metni</a>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:2px;min-width:180px">
-        <span style="font-size:12.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3,#6B6A73);margin-bottom:6px">Destek</span>
-        <a href="./iletisim.html" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">İletişim</a>
-        <a href="./hesap-silme.html" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">Hesap silme</a>
-        <a href="./iletisim.html#telif" style="min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--ink2,#6B6A73)">Telif ihlali bildirimi</a>
-      </div>
+      <ol class="ladder" aria-label="Tekrar aralıkları">
+        <li class="on"><b>1</b>gün</li><li><b>3</b>gün</li><li><b>7</b>gün</li><li><b>14</b>gün</li><li class="end"><b>✓</b>yok edildi</li>
+      </ol>
     </div>
-  </footer>
-</div>
+    <div class="quiz">
+      <p class="q">Kimo balını unutup dondurucuda bıraktı, bal taş gibi dondu. Bal şu an hangi hâlde?</p>
+      <div class="opts">
+        <button type="button" data-ok>Katı</button><button type="button">Sıvı</button><button type="button">Gaz</button><button type="button">Plazma</button>
+      </div>
+      <p class="reply" aria-live="polite">Bir şıkka dokun.</p>
+    </div>
+  </div>
+</div></section>
 
+<section class="sec" id="nasil-calisir"><div class="wrap">
+  <div class="head"><h2>Çek, çöz, yok et</h2></div>
+  <ol class="steps">
+    <li><div class="pic"><div class="phone"><img loading="lazy" src="./img/ekran-cek.webp" width="720" height="1600" alt="Soru çekme ekranı"></div></div>
+      <h3>Yanlışını çek</h3><p>Denemede ya da kitapta takıldığın soruyu fotoğrafla. Şıklarını ve konusunu Kimo çıkarır, sen doğru şıkkı işaretlersin.</p></li>
+    <li><div class="pic"><div class="phone"><img loading="lazy" src="./img/ekran-coz.webp" width="720" height="1600" alt="Kalemle soru çözme ekranı"></div></div>
+      <h3>Günü gelince çöz</h3><p>Soru, unutmaya başladığın gün önüne gelir. Üstüne kalemle yaz, altını çiz, şıkkını işaretle.</p></li>
+    <li><div class="pic low"><div class="phone"><img loading="lazy" src="./img/ekran-yakaladin.webp" width="720" height="1600" alt="Yakaladın ekranı: bu soruyu yok ettin"></div></div>
+      <h3>Yok et</h3><p>Dört aşamayı da bilince soru yok olur, bir daha sorulmaz. Yanlış yaparsan ceza yok; merdivene baştan başlarsın.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec alt" id="mentorlar"><div class="wrap">
+  <div class="head"><h2>Seni kim çalıştırsın?</h2><p class="lede">Hatırlatmalar seçtiğin mentorun ağzından gelir. Birine dokun, sana da seslensin; yine dokunursan başka bir şey söyler.</p></div>
+  <div class="mentors">
+    <button type="button" aria-pressed="true" data-mentor="muazzez-teyze" data-name="Muazzez Teyze"><img loading="lazy" src="./img/mentor-muazzez-teyze.webp" width="256" height="256" alt=""><span>Muazzez Teyze<br><small>Tatlı tatlı vicdan yaptırır</small></span></button>
+    <button type="button" aria-pressed="false" data-mentor="sanayi-ustasi" data-name="Sanayi Ustası"><img loading="lazy" src="./img/mentor-sanayi-ustasi.webp" width="256" height="256" alt=""><span>Sanayi Ustası<br><small>Lafı dolandırmaz</small></span></button>
+    <button type="button" aria-pressed="false" data-mentor="adanali-arabeskci" data-name="Adanalı Arabeskçi"><img loading="lazy" src="./img/mentor-adanali-arabeskci.webp" width="256" height="256" alt=""><span>Adanalı Arabeskçi<br><small>Dertle ders çalıştırır</small></span></button>
+    <button type="button" aria-pressed="false" data-mentor="okul-muduru" data-name="Okul Müdürü"><img loading="lazy" src="./img/mentor-okul-muduru.webp" width="256" height="256" alt=""><span>Okul Müdürü<br><small>Zil çaldı mı bekletmez</small></span></button>
+  </div>
+  <div class="says" aria-live="polite"><img src="./img/mentor-muazzez-teyze.webp" width="256" height="256" alt=""><div><span><b>Muazzez Teyze</b>, şimdi</span><p>Çayını koydum kuzum, 6 tekrarı birlikte halledelim.</p></div></div>
+</div></section>
+
+<section class="sec" id="hatalarim"><div class="wrap duo flip">
+  <div class="phones">
+    <div class="phone"><img loading="lazy" src="./img/ekran-hatalarim.webp" width="720" height="1600" alt="Hatalarım ekranı: derslere göre halka ve tekrar aşamaları"></div>
+    <div class="phone"><img loading="lazy" src="./img/ekran-galeri.webp" width="720" height="1600" alt="Tüm sorular galerisi"></div>
+  </div>
+  <div>
+    <h2>Nerede takıldığını gör</h2>
+    <ul class="ticks">
+      <li><b>Ders ders halka</b><span>Hangi dersten kaç soru biriktirdiğin tek bakışta.</span></li>
+      <li><b>Aşama aşama tekrar</b><span>Kaç soru yolda, kaçını yok ettin.</span></li>
+      <li><b>Bütün soruların bir galeride</b><span>Hata türüne göre süz, istediğin sıraya diz, yeniden çöz.</span></li>
+      <li><b>Çalışma düzenin</b><span>Sınava kalan gün ve hangi gün çalıştığın Bugün ekranında.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec band" id="lig"><div class="wrap duo">
+  <div>
+    <h2>Arkadaşlarınla çalış</h2>
+    <p class="lede" style="margin-top:14px">Takıldığın soruyu gönder, aynı sıralamada yarış, seriyi birlikte büyüt.</p>
+    <ul class="ticks">
+      <li><b>Haftalık lig</b><span>Her hafta yeni bir grup. Üst sıralar bir üst lige çıkar.</span></li>
+      <li><b>Arkadaşına soru gönder</b><span>Takıldığın soruyu yolla, o da çözsün.</span></li>
+      <li><b>Ortak seri</b><span>İkiniz de çalıştıkça büyür.</span></li>
+    </ul>
+  </div>
+  <div class="phones">
+    <div class="phone"><img loading="lazy" src="./img/ekran-lig.webp" width="720" height="1600" alt="Haftalık lig sıralaması"></div>
+    <div class="phone"><img loading="lazy" src="./img/ekran-arkadaslar.webp" width="720" height="1600" alt="Arkadaş sıralaması"></div>
+  </div>
+</div></section>
+
+<section class="sec" id="plus"><div class="wrap">
+  <div class="head"><h2>Ücretsiz başla, yetmezse Plus</h2><p class="lede">Hata defterin, tekrar planın ve pratik her iki durumda da sınırsız. Plus, yapay zekânın okuyacağı soru sayısını artırır.</p></div>
+  <div class="plans">
+    <div class="plan">
+      <h3>Ücretsiz</h3>
+      <p class="price">0 ₺</p>
+      <ul><li>8 saatte 5 soru analizi</li><li>Ayda 300 analiz</li><li>Reklam izleyerek günde 3 ek analiz</li><li>Defter, tekrar ve pratik sınırsız</li></ul>
+    </div>
+    <div class="plan plus">
+      <h3>Kimo Plus</h3>
+      <div class="seg" role="group" aria-label="Ödeme dönemi"><button type="button" data-plan="yil" aria-pressed="true">Yıllık</button><button type="button" data-plan="ay" aria-pressed="false">Aylık</button></div>
+      <div><p class="price">33,33 ₺ <small>/ay</small></p><p class="note sub" style="margin-top:8px">Yılda 400 ₺ olarak tahsil edilir; aylık plana göre %17 daha uygun.</p></div>
+      <ul><li>8 saatte 50 soru analizi, 10 kat daha fazla</li><li>Ayda 1.000 analiz</li><li>Denemenin bütün yanlışlarını tek seferde çek</li><li>Reklam yok</li><li>7 gün ücretsiz deneme</li></ul>
+    </div>
+  </div>
+  <p class="fine">Aylık plan 40 ₺, yıllık plan 400 ₺. Abonelik uygulama içinden başlatılır ve mağaza hesabından tahsil edilir. Deneme bitmeden iptal edilmezse otomatik yenilenir; iptal, mağaza hesabının abonelik ayarlarından yapılır.</p>
+</div></section>
+
+<section class="sec alt" id="sss"><div class="wrap">
+  <div class="head"><h2>Merak edilenler</h2></div>
+  <div class="faq">
+    <details open><summary>Çektiğim fotoğrafları kim görüyor?</summary><p>Varsayılan olarak yalnızca sen. Bir soruyu arkadaşına gönderirsen o kişi de görür. Fotoğraf, sorunun okunması için yurt dışındaki yapay zekâ servisine kimliğin eklenmeden iletilir; bunu hesap açarken onaylarsın. Bir şikâyet ya da güvenlik incelemesinde yetkili moderatörümüz görebilir. Ayrıntılar <a href="./gizlilik-politikasi.html">Gizlilik Politikası</a>'nda.</p></details>
+    <details><summary>Kimo soruyu benim yerime çözüyor mu?</summary><p>Hayır. Yapay zekâ soruyu okur, dersini ve konusunu çıkarır; çözüm ya da doğru cevap üretmez. Doğru şıkkı sen işaretlersin. Amaç soruyu çözdürmek değil, aynı hatayı bir daha yapmaman.</p></details>
+    <details><summary>Analiz hakkım bitince ne oluyor?</summary><p>Fotoğrafı sıraya alabilirsin; hakkın yenilenince Kimo okur ve soru defterine düşer. İstersen kısa bir reklam izleyip ek hak kazanırsın. Defterindeki soruları çözmek hiçbir zaman hak harcamaz.</p></details>
+    <details><summary>iPhone'da var mı?</summary><p>Henüz değil. Kimo şu an Android'de; App Store sürümü yakında.</p></details>
+    <details><summary>Kaç yaşından itibaren kullanılabilir?</summary><p>13 yaş ve üzeri. Kayıt sırasında doğum yılı sorulur; 13 yaşından küçük olduğunu belirtenler hesap açamaz.</p></details>
+    <details><summary>Hesabımı nasıl silerim?</summary><p>Uygulamada Ayarlar'dan Hesabımı sil'e dokun. Uygulamaya erişimin yoksa e-postayla da isteyebilirsin; adımlar <a href="./hesap-silme.html">Hesap silme</a> sayfasında.</p></details>
+    <details><summary>Bir öğretmenin yerini tutar mı?</summary><p>Hayır. Kimo bir çalışma aracıdır; öğretmenlik, özel ders ya da danışmanlık hizmeti değildir ve sınav sonucuna dair garanti vermez.</p></details>
+  </div>
+</div></section>
+
+<section class="final band"><div class="wrap">
+  <div class="bubble"><picture><source srcset="./img/kimo-celebrate-sabit.webp" media="(prefers-reduced-motion: reduce)"><img loading="lazy" src="./img/kimo-celebrate.webp" width="316" height="409" alt="Kutlayan Kimo"></picture></div>
+  <h2>Yanlışların en iyi kaynağın</h2>
+  <p class="lede">İlk sorunu bugün çek.</p>
+  <div class="stores">
+    <a class="btn white" href="https://play.google.com/store/apps/details?id=work.kimo.app&amp;referrer=utm_source%3Dkimo.work%26utm_campaign%3Dkapanis">Google Play'den indir</a>
+    <span class="soon"><span><small>Yakında</small><b>App Store</b></span></span>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div><a class="brand" href="./index.html"><img src="./logo-rozet.svg" width="34" height="33" alt="">kimo</a><p>YKS'ye hazırlananlar için hata defteri. Türkçe, 13 yaş ve üzeri.</p><p style="margin-top:14px">© 2026 <a href="mailto:ebubekirtahakaragoz@gmail.com">Ebubekir Taha Karagöz</a></p></div>
+  <div><b>Yasal</b><a href="./kullanim-kosullari.html">Kullanım Koşulları</a><a href="./gizlilik-politikasi.html">Gizlilik Politikası</a><a href="./kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a></div>
+  <div><b>Destek</b><a href="./iletisim.html">İletişim</a><a href="./hesap-silme.html">Hesap silme</a><a href="./iletisim.html#telif">Telif ihlali bildirimi</a></div>
+</div></footer>
+<div class="dock"><a class="btn" href="https://play.google.com/store/apps/details?id=work.kimo.app&amp;referrer=utm_source%3Dkimo.work%26utm_campaign%3Dcubuk">Ücretsiz indir</a></div>
 </body>
 </html>

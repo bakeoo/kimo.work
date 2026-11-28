@@ -3,124 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hesap silme — Kimo</title>
+<title>Hesap silme | Kimo</title>
 <meta name="description" content="Kimo hesabınızı uygulama içinden veya e-posta ile nasıl sildireceğiniz; silindiğinde nelerin gittiği ve ne kadar sürdüğü.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./site.css?v=3">
 <link rel="icon" href="./favicon.ico?v=3" sizes="48x48">
 <link rel="icon" href="./favicon.svg?v=3" type="image/svg+xml">
-<link rel="icon" href="./favicon-32.png?v=3" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=3">
 <link rel="manifest" href="./site.webmanifest">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#170D14" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Hesap silme — Kimo">
+<meta property="og:title" content="Hesap silme | Kimo">
 <meta property="og:description" content="Kimo hesabınızı uygulama içinden veya e-posta ile nasıl sildireceğiniz; silindiğinde nelerin gittiği ve ne kadar sürdüğü.">
+<meta property="og:image" content="https://kimo.work/img/paylasim.png">
 <meta property="og:site_name" content="Kimo">
 <meta property="og:locale" content="tr_TR">
-<meta name="twitter:card" content="summary">
-<style>
-  :root{
-    --paper:#FFFFFF; --card:#F3F3F5; --sunken:#F3F3F5; --line:#ECECEF; --shadow:#E2E2E7;
-    --ink:#1B1A1F; --ink2:#6B6A73; --ink3:#6B6A73;
-    --coral:#C8174A; --coral-deep:#8E0E33; --coral-ink:#B8163F; --coral-soft:#FCEBF0; --coral-ink2:#6B6A73;
-    --photo:#F3F3F5;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#170D14; --card:#241620; --sunken:#241620; --line:#33212D; --shadow:#0B0609;
-      --ink:#FBEFF3; --ink2:#B79AA8; --ink3:#B79AA8;
-      --coral:#E8285F; --coral-deep:#9C1240; --coral-ink:#F0607F; --coral-soft:#3A1627; --coral-ink2:#B79AA8;
-      --photo:#241620;
-    }
-  }
-  html{ scroll-behavior:smooth; }
-  body{ margin:0; background:var(--paper,#FFFFFF); color:var(--ink,#1B1A1F); font-family:'Nunito',system-ui,sans-serif;font-weight:500; -webkit-font-smoothing:antialiased; }
-  a{ color:var(--coral-ink,#B8163F); text-decoration:none; }
-  a:hover{ text-decoration:underline; }
-  *{ box-sizing:border-box; }
-</style>
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
 
-<div style="display:flex;flex-direction:column;align-items:center;width:100%">
-  <header style="width:100%;display:flex;justify-content:center;border-bottom:1px solid var(--line,#ECECEF);background:var(--paper,#FFFFFF);position:sticky;top:0;z-index:10">
-    <div style="width:100%;max-width:920px;padding:12px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-      <a href="./index.html" style="min-height:44px;display:flex;align-items:center;gap:10px;color:var(--ink,#1B1A1F)">
-        <img src="./logo-rozet.svg" width="34" height="33" alt="" style="flex:none">
-        <span style="font-family:'Nunito',sans-serif;font-size:25px;font-weight:900;letter-spacing:-0.02em;line-height:1">kimo</span>
-      </a>
-      <nav style="flex:1;display:flex;align-items:center;justify-content:flex-end;gap:2px;flex-wrap:wrap">
-        <a href="./kullanim-kosullari.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;font-weight:500;color:var(--ink2,#6B6A73)">Kullanım Koşulları</a>
-        <a href="./gizlilik-politikasi.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;font-weight:500;color:var(--ink2,#6B6A73)">Gizlilik</a>
-        <a href="./kvkk-aydinlatma-metni.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;font-weight:500;color:var(--ink2,#6B6A73)">KVKK</a>
-        <a href="./hesap-silme.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;font-weight:700;color:var(--coral-ink,#B8163F)">Hesap silme</a>
-        <a href="./iletisim.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;font-weight:500;color:var(--ink2,#6B6A73)">İletişim</a>
-      </nav>
-    </div>
-  </header>
-  <main style="width:100%;max-width:920px;padding:40px 24px 0;display:flex;flex-direction:column;gap:24px">
-    <div style="display:flex;flex-direction:column;gap:12px;max-width:68ch">
-      <a href="./index.html" style="min-height:44px;display:flex;align-items:center;gap:6px;font-size:14.5px;font-weight:700;color:var(--ink2,#6B6A73);align-self:flex-start">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Kimo</a>
-      <h1 style="margin:0;font-family:'Nunito',sans-serif;font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.1;letter-spacing:-0.01em">Hesap silme</h1>
-      <p style="margin:0;font-size:17px;line-height:1.65;color:var(--ink2,#6B6A73)">Kimo hesabınızı istediğiniz zaman silebilirsiniz. Uygulamaya erişiminiz olmasa da bu sayfadaki yolla talep edebilirsiniz.</p>
-    </div>
-    <article style="max-width:68ch;display:flex;flex-direction:column;gap:14px;padding-bottom:24px">
-      <h2 id="uygulama-ici" style="margin:14px 0 0;font-family:'Nunito',sans-serif;font-size:clamp(21px,3vw,25px);font-weight:800;line-height:1.25;scroll-margin-top:84px">Uygulama içinden silme</h2>
-      <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">En hızlı yol budur ve ek bir onay beklemez.</p>
-      <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px"><div style="display:flex;flex-direction:column;gap:10px">
-          <div style="display:flex;gap:11px;align-items:flex-start"><span style="width:24px;height:24px;border-radius:12px;background:var(--coral-soft,#FCEBF0);color:var(--coral-ink,#B8163F);font-family:'Nunito',sans-serif;font-size:14px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none">1</span><span style="flex:1;font-size:16px;line-height:1.6">Uygulamayı açın ve <strong style="color:var(--ink,#1B1A1F)">Profil</strong> sekmesine gidin.</span></div>
-          <div style="display:flex;gap:11px;align-items:flex-start"><span style="width:24px;height:24px;border-radius:12px;background:var(--coral-soft,#FCEBF0);color:var(--coral-ink,#B8163F);font-family:'Nunito',sans-serif;font-size:14px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none">2</span><span style="flex:1;font-size:16px;line-height:1.6"><strong style="color:var(--ink,#1B1A1F)">Ayarlar</strong>'ı açın.</span></div>
-          <div style="display:flex;gap:11px;align-items:flex-start"><span style="width:24px;height:24px;border-radius:12px;background:var(--coral-soft,#FCEBF0);color:var(--coral-ink,#B8163F);font-family:'Nunito',sans-serif;font-size:14px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none">3</span><span style="flex:1;font-size:16px;line-height:1.6">En alttaki <strong style="color:var(--ink,#1B1A1F)">Hesabımı sil</strong>’e dokunun ve onaylayın.</span></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./index.html"><img src="./logo-rozet.svg" width="36" height="35" alt="">kimo</a>
+  <nav aria-label="Sayfa">
+    <a href="./index.html#nasil-calisir">Nasıl çalışır</a>
+    <a href="./index.html#mentorlar">Mentorlar</a>
+    <a href="./index.html#plus">Plus</a>
+    <a href="./index.html#sss">Sorular</a>
+  </nav>
+  <a class="btn small" href="https://play.google.com/store/apps/details?id=work.kimo.app&amp;referrer=utm_source%3Dkimo.work%26utm_campaign%3Dust">İndir</a>
+</div></header>
+
+<main id="icerik">
+<div class="doc-head"><div class="wrap"><h1>Hesap silme</h1>
+<p>Kimo hesabınızı istediğiniz zaman silebilirsiniz. Uygulamaya erişiminiz olmasa da bu sayfadaki yolla talep edebilirsiniz.</p></div></div>
+<div class="wrap doc one">
+<article>
+      <h2 id="uygulama-ici">Uygulama içinden silme</h2>
+      <p>En hızlı yol budur ve ek bir onay beklemez.</p>
+      <div class="box"><ol class="num"><li><span>Uygulamayı açın ve <strong>Profil</strong> sekmesine gidin.</span></li>
+          <li><span><strong>Ayarlar</strong>'ı açın.</span></li>
+          <li><span>En alttaki <strong>Hesabımı sil</strong>’e dokunun ve onaylayın.</span></li></ol></div>
+      <h2 id="e-posta-ile">Uygulamaya erişiminiz yoksa</h2>
+      <p>Telefonunuz değiştiyse veya uygulamayı kaldırdıysanız, hesabınızı e-postayla sildirebilirsiniz.</p>
+      <div class="box"><b>Silme talebi gönderin</b>
+        <p>Hesabınıza kayıtlı e-posta adresinden <a href="mailto:kimo.iletisim@gmail.com">kimo.iletisim@gmail.com</a> adresine yazın. Konu satırına <strong>“Hesap silme talebi”</strong> yazmanız yeterlidir.</p>
+        <p>Kimliğinizi doğrulamak için yalnızca hesabınıza kayıtlı adresten yazmanızı isteriz; ek belge talep etmeyiz. Farklı bir adresten yazıyorsanız hesabın kullanıcı adını belirtin, doğrulama için kayıtlı adrese bir onay mesajı göndeririz.</p></div>
+
+      <h2 id="ne-siliniyor">Silindiğinde ne oluyor</h2>
+      <p>Silme <strong>kalıcıdır</strong>. Bekleme süresi, geri alma penceresi veya arşivleme yoktur; işlem tamamlandıktan sonra veriler geri getirilemez.</p>
+      <div class="cols"><div class="box tint"><b>Silinenler</b>
+          <ul><li>Hesabınız ve giriş bilgileriniz</li><li>Takma adınız ve profil fotoğrafınız</li><li>Yüklediğiniz tüm soru fotoğrafları</li><li>Hata defteriniz, notlarınız ve tekrar planınız</li><li>XP, seri, lig geçmişi ve rozetleriniz</li><li>Arkadaşlıklarınız ve gönderdiğiniz sorular</li></ul>
+        </div><div class="box"><b>Kalabilecekler</b>
+          <ul><li>Yasal saklama yükümlülüğü bulunan kayıtlar (ör. onay defterindeki zaman damgaları), mevzuatın öngördüğü süre boyunca</li><li>Hakkınızda yapılmış ve incelemesi süren şikâyet kayıtları</li><li>Daha önce bir arkadaşınıza gönderdiğiniz bir içerik, onun tarafında kalabilir</li><li>Hata kayıtlarındaki teknik izler, sağlayıcının saklama süresi boyunca</li></ul>
         </div></div>
 
-      <h2 id="e-posta-ile" style="margin:14px 0 0;font-family:'Nunito',sans-serif;font-size:clamp(21px,3vw,25px);font-weight:800;line-height:1.25;scroll-margin-top:84px">Uygulamaya erişiminiz yoksa</h2>
-      <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">Telefonunuz değiştiyse veya uygulamayı kaldırdıysanız, hesabınızı e-postayla sildirebilirsiniz.</p>
-      <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px"><span style="font-family:'Nunito',sans-serif;font-size:18px;font-weight:800">Silme talebi gönderin</span>
-        <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">Hesabınıza kayıtlı e-posta adresinden <a href="mailto:kimo.iletisim@gmail.com" style="font-weight:700">kimo.iletisim@gmail.com</a> adresine yazın. Konu satırına <strong style="color:var(--ink,#1B1A1F)">“Hesap silme talebi”</strong> yazmanız yeterlidir.</p>
-        <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">Kimliğinizi doğrulamak için yalnızca hesabınıza kayıtlı adresten yazmanızı isteriz; ek belge talep etmeyiz. Farklı bir adresten yazıyorsanız hesabın kullanıcı adını belirtin, doğrulama için kayıtlı adrese bir onay mesajı göndeririz.</p></div>
-
-      <h2 id="ne-siliniyor" style="margin:14px 0 0;font-family:'Nunito',sans-serif;font-size:clamp(21px,3vw,25px);font-weight:800;line-height:1.25;scroll-margin-top:84px">Silindiğinde ne oluyor</h2>
-      <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">Silme <strong style="color:var(--ink,#1B1A1F)">kalıcıdır</strong>. Bekleme süresi, geri alma penceresi veya arşivleme yoktur; işlem tamamlandıktan sonra veriler geri getirilemez.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <span style="font-family:'Nunito',sans-serif;font-size:17px;font-weight:800;color:var(--coral-ink,#B8163F)">Silinenler</span>
-          <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px"><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Hesabınız ve giriş bilgileriniz</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Takma adınız ve profil fotoğrafınız</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Yüklediğiniz tüm soru fotoğrafları</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Hata defteriniz, notlarınız ve tekrar planınız</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">XP, seri, lig geçmişi ve rozetleriniz</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Arkadaşlıklarınız ve gönderdiğiniz sorular</li></ul>
-        </div>
-        <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:20px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:10px">
-          <span style="font-family:'Nunito',sans-serif;font-size:17px;font-weight:800;color:var(--ink,#1B1A1F)">Kalabilecekler</span>
-          <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px"><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Yasal saklama yükümlülüğü bulunan kayıtlar (ör. onay defterindeki zaman damgaları), mevzuatın öngördüğü süre boyunca</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Hakkınızda yapılmış ve incelemesi süren şikâyet kayıtları</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Daha önce bir arkadaşınıza gönderdiğiniz bir içerik, onun tarafında kalabilir</li><li style="font-size:16px;line-height:1.7;color:var(--ink2,#6B6A73)">Hata kayıtlarındaki teknik izler, sağlayıcının saklama süresi boyunca</li></ul>
-        </div>
-      </div>
-
-      <h2 id="sure" style="margin:14px 0 0;font-family:'Nunito',sans-serif;font-size:clamp(21px,3vw,25px);font-weight:800;line-height:1.25;scroll-margin-top:84px">Ne kadar sürede işlenir</h2>
-      <div style="background:var(--card,#FFFFFF);border-radius:22px;padding:22px;box-shadow:0 2px 0 var(--shadow,#E2E2E7);display:flex;flex-direction:column;gap:12px"><div style="display:flex;flex-direction:column;gap:10px">
-          <div style="display:flex;gap:12px;align-items:baseline"><span style="width:120px;flex:none;font-family:'Nunito',sans-serif;font-size:16px;font-weight:800">Anında</span><span style="flex:1;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">Uygulama içinden silme: onayladığınız anda gerçekleşir.</span></div>
-          <div style="height:1px;background:var(--line,#ECECEF)"></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span style="width:120px;flex:none;font-family:'Nunito',sans-serif;font-size:16px;font-weight:800">En geç 30 gün</span><span style="flex:1;font-size:15.5px;line-height:1.6;color:var(--ink2,#6B6A73)">E-posta ile gelen talepler; uygulamada genellikle birkaç iş günü içinde tamamlanır.</span></div>
-        </div></div>
-      <p style="margin:0;font-size:16px;line-height:1.75;color:var(--ink2,#6B6A73)">Silme yerine yalnızca bir soruyu veya fotoğrafı kaldırmak istiyorsanız, bunu uygulama içinden tek tek yapabilirsiniz. Verilerinizin bir kopyasını istemek için <a href="./kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>'ndeki başvuru yolunu kullanın.</p>
+      <h2 id="sure">Ne kadar sürede işlenir</h2>
+      <div class="box"><div class="pairs"><div><span>Anında</span><span>Uygulama içinden silme: onayladığınız anda gerçekleşir.</span></div><div><span>En geç 30 gün</span><span>E-posta ile gelen talepler; uygulamada genellikle birkaç iş günü içinde tamamlanır.</span></div></div></div>
+      <p>Silme yerine yalnızca bir soruyu veya fotoğrafı kaldırmak istiyorsanız, bunu uygulama içinden tek tek yapabilirsiniz. Verilerinizin bir kopyasını istemek için <a href="./kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>'ndeki başvuru yolunu kullanın.</p>
     </article>
-  </main>
-  <footer style="width:100%;display:flex;justify-content:center;margin-top:72px;border-top:1px solid var(--line,#ECECEF);background:var(--sunken,#F3F3F5)">
-    <div style="width:100%;max-width:920px;padding:32px 24px;display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start">
-      <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:6px">
-        <div style="display:flex;align-items:center;gap:9px"><img src="./logo-rozet.svg" width="28" height="27" alt="" style="flex:none"><span style="font-family:'Nunito',sans-serif;font-size:21px;font-weight:900;letter-spacing:-0.02em;line-height:1">kimo</span></div>
-        <span style="font-size:13.5px;line-height:1.6;color:var(--ink2,#6B6A73)">© 2026 Ebubekir Taha Karagöz</span>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:2px">
-        <a href="./index.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">Ana sayfa</a>
-        <a href="./kullanim-kosullari.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">Kullanım Koşulları</a>
-        <a href="./gizlilik-politikasi.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">Gizlilik</a>
-        <a href="./kvkk-aydinlatma-metni.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">KVKK</a>
-        <a href="./hesap-silme.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">Hesap silme</a>
-        <a href="./iletisim.html" style="min-height:44px;display:flex;align-items:center;padding:0 10px;font-size:14.5px;color:var(--ink2,#6B6A73)">İletişim</a>
-      </div>
-    </div>
-  </footer>
 </div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div><a class="brand" href="./index.html"><img src="./logo-rozet.svg" width="34" height="33" alt="">kimo</a><p>YKS'ye hazırlananlar için hata defteri. Türkçe, 13 yaş ve üzeri.</p><p style="margin-top:14px">© 2026 <a href="mailto:ebubekirtahakaragoz@gmail.com">Ebubekir Taha Karagöz</a></p></div>
+  <div><b>Yasal</b><a href="./kullanim-kosullari.html">Kullanım Koşulları</a><a href="./gizlilik-politikasi.html">Gizlilik Politikası</a><a href="./kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a></div>
+  <div><b>Destek</b><a href="./iletisim.html">İletişim</a><a href="./hesap-silme.html">Hesap silme</a><a href="./iletisim.html#telif">Telif ihlali bildirimi</a></div>
+</div></footer>
 </body>
 </html>
